@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="bgPT" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#d8e0a0"/>
+      <stop offset="55%" stop-color="#6e7a3a"/>
+      <stop offset="100%" stop-color="#20260e"/>
+    </radialGradient>
+    <linearGradient id="robePT" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6a8040"/>
+      <stop offset="100%" stop-color="#384a1e"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="62" fill="url(#bgPT)"/>
+  <circle cx="64" cy="64" r="62" fill="none" stroke="#141a08" stroke-width="3"/>
+
+  <!-- Distant catapult silhouette in the background, ties to his gimmick -->
+  <g opacity="0.32" stroke="#20260e" stroke-width="2" fill="none">
+    <circle cx="106" cy="100" r="7"/>
+    <circle cx="88" cy="100" r="7"/>
+    <line x1="106" y1="93" x2="97" y2="72"/>
+    <line x1="88" y1="93" x2="97" y2="72"/>
+    <line x1="97" y1="80" x2="108" y2="58"/>
+  </g>
+
+  <!-- Robe: casual, no fancy collar/brooch — thrown on, unfussy -->
+  <path d="M 8 128 Q 16 94 38 89 L 90 89 Q 112 94 120 128 Z" fill="url(#robePT)" stroke="#0e1406" stroke-width="1.4"/>
+  <path d="M 52 89 L 64 102 L 76 89 Z" fill="#2e3a18" stroke="#0e1406" stroke-width="0.8"/>
+  <path d="M 40 91 Q 64 95 88 91" fill="none" stroke="#a8b866" stroke-width="1.2"/>
+  <!-- loosely tied sash, slightly crooked (casual, "隨意穿即可") -->
+  <path d="M 44 96 L 56 108 L 50 112 L 40 100 Z" fill="#4a5a28" stroke="#0e1406" stroke-width="0.8"/>
+
+  <!-- Neck -->
+  <path d="M 56 80 L 56 90 L 72 90 L 72 80 Z" fill="#dcb890"/>
+
+  <!-- Head — younger, plainer, unpolished features -->
+  <ellipse cx="64" cy="58" rx="25" ry="31" fill="#e0b890"/>
+
+  <!-- Loose, slightly unkempt hair — no cap, no headwrap -->
+  <path d="M 39 40 Q 34 30 46 22 Q 64 14 82 22 Q 94 30 89 40 Q 92 50 88 58 L 82 50 Q 84 36 74 28 Q 64 24 54 28 Q 44 36 46 50 L 40 58 Q 36 50 39 40 Z" fill="#26241c"/>
+  <path d="M 40 54 Q 34 66 38 80 L 43 72 Q 40 62 44 54 Z" fill="#26241c"/>
+  <path d="M 88 54 Q 94 66 90 80 L 85 72 Q 88 62 84 54 Z" fill="#26241c"/>
+  <!-- a stray tuft sticking up, unfussy -->
+  <path d="M 60 20 Q 58 12 64 10 Q 68 12 66 20 Z" fill="#26241c"/>
+
+  <!-- Plain, unimpressed brow -->
+  <path d="M 44 63 Q 52 60 58 63 L 57 66 Q 52 64 46 66 Z" fill="#26241c"/>
+  <path d="M 84 63 Q 76 60 70 63 L 71 66 Q 76 64 82 66 Z" fill="#26241c"/>
+
+  <!-- Small, plain eyes -->
+  <path d="M 46 72 Q 50 70 54 72 Q 50 74 46 72 Z" fill="#fff2e0"/>
+  <path d="M 74 72 Q 78 70 82 72 Q 78 74 74 72 Z" fill="#fff2e0"/>
+  <ellipse cx="50" cy="72.2" rx="1.7" ry="2" fill="#1c1408"/>
+  <ellipse cx="78" cy="72.2" rx="1.7" ry="2" fill="#1c1408"/>
+
+  <!-- Nose -->
+  <path d="M 61 76 Q 64 82 67 76" fill="none" stroke="#a8845e" stroke-width="1.3" stroke-linecap="round"/>
+
+  <!-- Wry, faintly amused mouth -->
+  <path d="M 56 88 Q 64 90 70 87" fill="none" stroke="#1c1408" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Light stubble, not a full groomed beard (casual/unkempt) -->
+  <path d="M 50 90 Q 64 98 78 90 Q 76 96 64 100 Q 52 96 50 90 Z" fill="#3a3830" opacity="0.55"/>
+
+  <!-- Fist holding a chunk of rock (投石 identity), held loosely/casually -->
+  <g transform="translate(104 84) rotate(10)">
+    <ellipse cx="0" cy="0" rx="9" ry="8" fill="#dcb890" stroke="#141a08" stroke-width="1"/>
+    <path d="M -6 -14 L -1 -19 L 5 -16 L 6 -9 L 0 -5 L -6 -8 Z" fill="#6b7a4a" stroke="#141a08" stroke-width="1"/>
+    <path d="M -3 -14 L 1 -16 L 3 -11" fill="none" stroke="#8a9a64" stroke-width="0.8"/>
+  </g>
+</svg>

@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="bgDW" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#ff5522"/>
+      <stop offset="55%" stop-color="#7a1808"/>
+      <stop offset="100%" stop-color="#2a0805"/>
+    </radialGradient>
+    <linearGradient id="armorDW" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a1a0a"/>
+      <stop offset="100%" stop-color="#0a0502"/>
+    </linearGradient>
+    <linearGradient id="helmetDW" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b4a1d"/>
+      <stop offset="50%" stop-color="#3a2010"/>
+      <stop offset="100%" stop-color="#1a0a05"/>
+    </linearGradient>
+    <linearGradient id="halberdDW" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d0d0d8"/>
+      <stop offset="100%" stop-color="#3a3a45"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <circle cx="64" cy="64" r="62" fill="url(#bgDW)"/>
+  <circle cx="64" cy="64" r="62" fill="none" stroke="#0a0502" stroke-width="3"/>
+
+  <!-- Crossed twin halberds (雙鐵戟) behind - signature weapon -->
+  <g transform="rotate(-28 64 64)" opacity="0.95">
+    <line x1="64" y1="2" x2="64" y2="126" stroke="#3a2010" stroke-width="4"/>
+    <line x1="64" y1="2" x2="64" y2="126" stroke="#1a0a05" stroke-width="2"/>
+    <!-- Halberd blade -->
+    <path d="M 64 2 L 50 18 L 56 22 L 50 32 L 64 28 Z" fill="url(#halberdDW)" stroke="#0a0502" stroke-width="0.8"/>
+    <path d="M 64 2 L 78 18 L 72 22 L 78 32 L 64 28 Z" fill="url(#halberdDW)" stroke="#0a0502" stroke-width="0.8"/>
+    <!-- Spike tip -->
+    <path d="M 64 2 L 60 -6 L 64 -10 L 68 -6 Z" fill="url(#halberdDW)" stroke="#0a0502" stroke-width="0.8"/>
+    <!-- Pommel -->
+    <circle cx="64" cy="14" r="3" fill="#d4a017" stroke="#0a0502" stroke-width="0.6"/>
+    <!-- Tassel -->
+    <path d="M 60 122 L 58 130 M 64 122 L 64 130 M 68 122 L 70 130" stroke="#c83020" stroke-width="1.2"/>
+  </g>
+  <g transform="rotate(28 64 64)" opacity="0.95">
+    <line x1="64" y1="2" x2="64" y2="126" stroke="#3a2010" stroke-width="4"/>
+    <line x1="64" y1="2" x2="64" y2="126" stroke="#1a0a05" stroke-width="2"/>
+    <path d="M 64 2 L 50 18 L 56 22 L 50 32 L 64 28 Z" fill="url(#halberdDW)" stroke="#0a0502" stroke-width="0.8"/>
+    <path d="M 64 2 L 78 18 L 72 22 L 78 32 L 64 28 Z" fill="url(#halberdDW)" stroke="#0a0502" stroke-width="0.8"/>
+    <path d="M 64 2 L 60 -6 L 64 -10 L 68 -6 Z" fill="url(#halberdDW)" stroke="#0a0502" stroke-width="0.8"/>
+    <circle cx="64" cy="14" r="3" fill="#d4a017" stroke="#0a0502" stroke-width="0.6"/>
+    <path d="M 60 122 L 58 130 M 64 122 L 64 130 M 68 122 L 70 130" stroke="#c83020" stroke-width="1.2"/>
+  </g>
+
+  <!-- Bear pelt cape on shoulders (古之惡來 brute strength imagery) -->
+  <path d="M 2 110 Q 14 88 30 86 L 32 100 Q 18 102 10 118 Z" fill="#3a2010" stroke="#0a0502" stroke-width="1"/>
+  <path d="M 12 96 L 14 102 M 18 92 L 20 98 M 24 90 L 26 96" stroke="#6b4a1d" stroke-width="0.6"/>
+  <path d="M 126 110 Q 114 88 98 86 L 96 100 Q 110 102 118 118 Z" fill="#3a2010" stroke="#0a0502" stroke-width="1"/>
+  <path d="M 116 96 L 114 102 M 110 92 L 108 98 M 104 90 L 102 96" stroke="#6b4a1d" stroke-width="0.6"/>
+
+  <!-- Massive black/iron chest armor with rivets (heavy bodyguard armor) -->
+  <path d="M 4 128 Q 14 86 38 84 L 90 84 Q 114 86 124 128 Z" fill="url(#armorDW)" stroke="#0a0502" stroke-width="1.5"/>
+  <!-- Heavy vertical plate ridges -->
+  <path d="M 44 90 L 44 128 M 54 90 L 54 128 M 64 90 L 64 128 M 74 90 L 74 128 M 84 90 L 84 128" stroke="#6a3020" stroke-width="0.7"/>
+  <!-- Horizontal plate bands with rivets -->
+  <path d="M 30 98 Q 64 94 98 98" fill="none" stroke="#0a0502" stroke-width="1"/>
+  <path d="M 26 110 Q 64 106 102 110" fill="none" stroke="#0a0502" stroke-width="1"/>
+  <g fill="#d4a017" stroke="#0a0502" stroke-width="0.4">
+    <circle cx="38" cy="98" r="1.5"/>
+    <circle cx="50" cy="98" r="1.5"/>
+    <circle cx="64" cy="98" r="1.5"/>
+    <circle cx="78" cy="98" r="1.5"/>
+    <circle cx="90" cy="98" r="1.5"/>
+    <circle cx="34" cy="110" r="1.5"/>
+    <circle cx="48" cy="110" r="1.5"/>
+    <circle cx="64" cy="110" r="1.5"/>
+    <circle cx="80" cy="110" r="1.5"/>
+    <circle cx="94" cy="110" r="1.5"/>
+  </g>
+  <!-- Bear-head emblem on chest -->
+  <path d="M 56 100 Q 56 92 64 90 Q 72 92 72 100 Q 72 108 64 110 Q 56 108 56 100 Z" fill="#1a0a05" stroke="#0a0502" stroke-width="0.6"/>
+  <circle cx="60" cy="100" r="1.5" fill="#ff5522"/>
+  <circle cx="68" cy="100" r="1.5" fill="#ff5522"/>
+  <path d="M 60 105 Q 64 108 68 105" fill="none" stroke="#ff5522" stroke-width="0.8" stroke-linecap="round"/>
+  <!-- Bear ears on emblem -->
+  <path d="M 56 92 L 53 89 L 56 90 Z M 72 92 L 75 89 L 72 90 Z" fill="#1a0a05" stroke="#0a0502" stroke-width="0.4"/>
+
+  <!-- Heavy pauldrons with iron spikes -->
+  <path d="M 16 92 Q 20 84 30 88 L 34 96 Q 24 102 16 96 Z" fill="#3a1a0a" stroke="#0a0502" stroke-width="1"/>
+  <path d="M 20 86 L 18 80 L 22 82 Z M 26 84 L 26 78 L 30 82 Z" fill="#6a3020"/>
+  <path d="M 112 92 Q 108 84 98 88 L 94 96 Q 104 102 112 96 Z" fill="#3a1a0a" stroke="#0a0502" stroke-width="1"/>
+  <path d="M 108 86 L 110 80 L 106 82 Z M 102 84 L 102 78 L 98 82 Z" fill="#6a3020"/>
+
+  <!-- Neck -->
+  <path d="M 54 78 L 54 88 L 74 88 L 74 78 Z" fill="#d8a878"/>
+
+  <!-- Bulky head (square jaw, thug-like proportions for 惡來) -->
+  <path d="M 34 56 Q 38 28 64 24 Q 90 28 94 56 Q 94 80 86 88 Q 76 94 64 94 Q 52 94 42 88 Q 34 80 34 56 Z" fill="#e8b888"/>
+  <!-- Jaw shadow -->
+  <path d="M 64 94 Q 78 92 86 86 Q 84 92 76 94 Q 70 96 64 96 Z" fill="#000" opacity="0.18"/>
+
+  <!-- Shaved/bald head + topknot (rough warrior look) -->
+  <path d="M 38 50 Q 44 30 64 26 Q 84 30 90 50 Q 64 38 38 50 Z" fill="#1a0a05"/>
+  <!-- Topknot -->
+  <ellipse cx="64" cy="22" rx="6" ry="8" fill="#1a0a05" stroke="#0a0502" stroke-width="0.5"/>
+  <rect x="60" y="14" width="8" height="4" fill="#c83020" stroke="#0a0502" stroke-width="0.4"/>
+
+  <!-- Iron forehead band (頭帶) -->
+  <path d="M 36 48 L 92 48 L 90 54 L 38 54 Z" fill="url(#helmetDW)" stroke="#0a0502" stroke-width="1"/>
+  <!-- Center metal stud -->
+  <circle cx="64" cy="51" r="3" fill="#d4a017" stroke="#0a0502" stroke-width="0.6"/>
+  <path d="M 64 49 L 65 53 L 62 51 L 66 51 L 63 53 Z" fill="#3a2010"/>
+
+  <!-- Side hair tufts (rough black bristles) -->
+  <path d="M 36 50 Q 30 70 34 92 L 40 86 Q 38 70 42 56 Z" fill="#1a0a05"/>
+  <path d="M 92 50 Q 98 70 94 92 L 88 86 Q 90 70 86 56 Z" fill="#1a0a05"/>
+
+  <!-- Vicious slanted thick eyebrows -->
+  <path d="M 40 62 L 56 67 L 55 71 L 39 67 Z" fill="#0a0502"/>
+  <path d="M 88 62 L 72 67 L 73 71 L 89 67 Z" fill="#0a0502"/>
+
+  <!-- Wild bulging eyes -->
+  <path d="M 42 74 Q 50 70 58 74 Q 50 78 42 74 Z" fill="#fff5e0"/>
+  <path d="M 70 74 Q 78 70 86 74 Q 78 78 70 74 Z" fill="#fff5e0"/>
+  <circle cx="50" cy="74" r="3" fill="#0a0502"/>
+  <circle cx="78" cy="74" r="3" fill="#0a0502"/>
+  <!-- Red bloodshot glint -->
+  <circle cx="50.5" cy="73.4" r="0.8" fill="#ff5522"/>
+  <circle cx="78.5" cy="73.4" r="0.8" fill="#ff5522"/>
+
+  <!-- Wide flat nose -->
+  <path d="M 58 78 Q 64 86 70 78 Q 66 82 64 82 Q 62 82 58 78" fill="#c89968" opacity="0.5"/>
+  <path d="M 62 82 Q 64 86 66 82" fill="none" stroke="#a07050" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Snarling open mouth showing teeth -->
+  <path d="M 52 88 Q 64 95 76 88 L 74 92 L 54 92 Z" fill="#3a1505"/>
+  <path d="M 55 89 L 57 91 M 60 90 L 60 92 M 64 90 L 64 92 M 68 90 L 68 92 M 71 89 L 73 91" stroke="#fff5d0" stroke-width="1.2"/>
+
+  <!-- Thick black moustache (drooping) -->
+  <path d="M 44 84 Q 52 87 60 84 Q 56 90 50 92 Q 46 88 44 84 Z" fill="#0a0502"/>
+  <path d="M 84 84 Q 76 87 68 84 Q 72 90 78 92 Q 82 88 84 84 Z" fill="#0a0502"/>
+
+  <!-- Battle scar from forehead to cheek (鬥猛痕跡) -->
+  <path d="M 42 56 L 38 68 L 36 78" fill="none" stroke="#c8806a" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 42 56 L 38 68 L 36 78" fill="none" stroke="#fff5e0" stroke-width="0.4" stroke-linecap="round"/>
+
+  <!-- Goatee (small dark) -->
+  <path d="M 58 96 Q 60 104 64 106 Q 68 104 70 96 Q 64 100 58 96 Z" fill="#0a0502"/>
+</svg>

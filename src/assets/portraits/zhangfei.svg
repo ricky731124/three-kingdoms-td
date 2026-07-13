@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="bgZF" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#e74c3c"/>
+      <stop offset="60%" stop-color="#8b1a08"/>
+      <stop offset="100%" stop-color="#3a0a04"/>
+    </radialGradient>
+    <linearGradient id="armorZF" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5a3424"/>
+      <stop offset="100%" stop-color="#1a0a05"/>
+    </linearGradient>
+    <linearGradient id="helmetZF" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d4a017"/>
+      <stop offset="50%" stop-color="#8b6322"/>
+      <stop offset="100%" stop-color="#3a2410"/>
+    </linearGradient>
+    <linearGradient id="spearZF" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c8c8d0"/>
+      <stop offset="100%" stop-color="#5a5a60"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <circle cx="64" cy="64" r="62" fill="url(#bgZF)"/>
+  <circle cx="64" cy="64" r="62" fill="none" stroke="#0a0502" stroke-width="3"/>
+
+  <!-- Crossed snake spears behind (signature 丈八蛇矛) -->
+  <g transform="rotate(-32 64 64)" opacity="0.85">
+    <line x1="64" y1="6" x2="64" y2="122" stroke="#3a2010" stroke-width="3.5"/>
+    <line x1="64" y1="6" x2="64" y2="122" stroke="#6b4a1d" stroke-width="1.8"/>
+    <!-- Snake spearhead top -->
+    <path d="M 64 6 Q 56 16 60 26 Q 62 22 64 26 Q 66 22 68 26 Q 72 16 64 6 Z" fill="url(#spearZF)" stroke="#1a1410" stroke-width="0.8"/>
+    <path d="M 60 24 Q 64 30 68 24" fill="none" stroke="#1a1410" stroke-width="0.6"/>
+    <!-- Tassel below head -->
+    <path d="M 58 28 L 56 38 M 64 28 L 64 40 M 70 28 L 72 38" stroke="#c0392b" stroke-width="1.2"/>
+  </g>
+  <g transform="rotate(32 64 64)" opacity="0.85">
+    <line x1="64" y1="6" x2="64" y2="122" stroke="#3a2010" stroke-width="3.5"/>
+    <line x1="64" y1="6" x2="64" y2="122" stroke="#6b4a1d" stroke-width="1.8"/>
+    <path d="M 64 6 Q 56 16 60 26 Q 62 22 64 26 Q 66 22 68 26 Q 72 16 64 6 Z" fill="url(#spearZF)" stroke="#1a1410" stroke-width="0.8"/>
+    <path d="M 60 24 Q 64 30 68 24" fill="none" stroke="#1a1410" stroke-width="0.6"/>
+    <path d="M 58 28 L 56 38 M 64 28 L 64 40 M 70 28 L 72 38" stroke="#c0392b" stroke-width="1.2"/>
+  </g>
+
+  <!-- Heavy chest armor / pauldrons -->
+  <path d="M 0 128 Q 8 88 32 84 L 96 84 Q 120 88 128 128 Z" fill="url(#armorZF)" stroke="#0a0502" stroke-width="1.5"/>
+  <!-- Scale armor pattern on chest -->
+  <g fill="#3a2418" stroke="#0a0502" stroke-width="0.4">
+    <path d="M 42 96 Q 48 92 54 96 Q 48 100 42 96 Z"/>
+    <path d="M 54 96 Q 60 92 66 96 Q 60 100 54 96 Z"/>
+    <path d="M 66 96 Q 72 92 78 96 Q 72 100 66 96 Z"/>
+    <path d="M 78 96 Q 84 92 90 96 Q 84 100 78 96 Z"/>
+    <path d="M 46 104 Q 52 100 58 104 Q 52 108 46 104 Z"/>
+    <path d="M 58 104 Q 64 100 70 104 Q 64 108 58 104 Z"/>
+    <path d="M 70 104 Q 76 100 82 104 Q 76 108 70 104 Z"/>
+    <path d="M 50 112 Q 56 108 62 112 Q 56 116 50 112 Z"/>
+    <path d="M 62 112 Q 68 108 74 112 Q 68 116 62 112 Z"/>
+  </g>
+  <!-- Pauldron studs -->
+  <circle cx="22" cy="98" r="3" fill="#d4a017" stroke="#0a0502" stroke-width="0.6"/>
+  <circle cx="22" cy="98" r="1" fill="#fff3a0"/>
+  <circle cx="106" cy="98" r="3" fill="#d4a017" stroke="#0a0502" stroke-width="0.6"/>
+  <circle cx="106" cy="98" r="1" fill="#fff3a0"/>
+  <!-- Neck guard plate -->
+  <path d="M 48 86 L 50 92 L 78 92 L 80 86 Z" fill="#d4a017" stroke="#0a0502" stroke-width="0.8"/>
+
+  <!-- Neck -->
+  <path d="M 54 78 L 54 88 L 74 88 L 74 78 Z" fill="#d8a878"/>
+  <path d="M 54 86 L 74 86" stroke="#8b6347" stroke-width="0.6"/>
+
+  <!-- Head - wider/bulkier for warrior -->
+  <ellipse cx="64" cy="58" rx="30" ry="32" fill="#e8b888"/>
+  <!-- Face shadow on right -->
+  <path d="M 64 28 Q 92 32 92 58 Q 92 78 78 86 Q 74 76 78 60 Q 80 40 64 30 Z" fill="#000" opacity="0.12"/>
+
+  <!-- Side hair (black) -->
+  <path d="M 34 56 Q 28 78 36 92 L 42 80 Q 40 70 44 60 Z" fill="#0a0502"/>
+  <path d="M 94 56 Q 100 78 92 92 L 86 80 Q 88 70 84 60 Z" fill="#0a0502"/>
+
+  <!-- TIGER HEAD HELMET -->
+  <!-- Helmet base -->
+  <path d="M 30 50 Q 36 22 64 18 Q 92 22 98 50 L 96 56 Q 64 36 32 56 Z" fill="url(#helmetZF)" stroke="#0a0502" stroke-width="1.5"/>
+  <!-- Tiger ears -->
+  <path d="M 34 24 Q 32 14 42 18 Q 44 22 42 30 Z" fill="url(#helmetZF)" stroke="#0a0502" stroke-width="1.2"/>
+  <path d="M 94 24 Q 96 14 86 18 Q 84 22 86 30 Z" fill="url(#helmetZF)" stroke="#0a0502" stroke-width="1.2"/>
+  <ellipse cx="38" cy="22" rx="2" ry="3" fill="#3a2010"/>
+  <ellipse cx="90" cy="22" rx="2" ry="3" fill="#3a2010"/>
+  <!-- Tiger forehead pattern (王 character stripes) -->
+  <path d="M 56 30 L 56 42 M 64 28 L 64 44 M 72 30 L 72 42" stroke="#0a0502" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 54 36 L 74 36" stroke="#0a0502" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Tiger fangs hanging down sides of helmet -->
+  <path d="M 36 50 L 34 60 L 38 58 Z" fill="#fff5d0" stroke="#0a0502" stroke-width="0.6"/>
+  <path d="M 92 50 L 94 60 L 90 58 Z" fill="#fff5d0" stroke="#0a0502" stroke-width="0.6"/>
+  <!-- Helmet center gem (red) -->
+  <circle cx="64" cy="50" r="3.5" fill="#e74c3c" stroke="#0a0502" stroke-width="0.8"/>
+  <circle cx="63" cy="49" r="1" fill="#ffaaaa"/>
+
+  <!-- Fierce angled eyebrows - thicker -->
+  <path d="M 40 62 L 56 67 L 55 72 L 39 67 Z" fill="#0a0502"/>
+  <path d="M 88 62 L 72 67 L 73 72 L 89 67 Z" fill="#0a0502"/>
+
+  <!-- Eyes - fierce wide -->
+  <path d="M 42 75 Q 50 71 58 75 Q 50 79 42 75 Z" fill="#fff5e0"/>
+  <path d="M 70 75 Q 78 71 86 75 Q 78 79 70 75 Z" fill="#fff5e0"/>
+  <circle cx="50" cy="75" r="2.6" fill="#0a0502"/>
+  <circle cx="78" cy="75" r="2.6" fill="#0a0502"/>
+  <!-- Red eye glint (fierce) -->
+  <circle cx="50.5" cy="74.5" r="0.8" fill="#ff6655"/>
+  <circle cx="78.5" cy="74.5" r="0.8" fill="#ff6655"/>
+
+  <!-- Nose - prominent -->
+  <path d="M 60 76 Q 64 82 68 76 Q 66 80 64 80 Q 62 80 60 76" fill="#c89968" opacity="0.6"/>
+  <path d="M 62 80 Q 64 84 66 80" fill="none" stroke="#a07050" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Mustache - thick swirled -->
+  <path d="M 44 82 Q 52 84 60 82 Q 56 87 50 88 Q 46 86 44 82 Z" fill="#0a0502"/>
+  <path d="M 84 82 Q 76 84 68 82 Q 72 87 78 88 Q 82 86 84 82 Z" fill="#0a0502"/>
+
+  <!-- Snarl mouth showing teeth -->
+  <path d="M 56 89 Q 64 92 72 89 L 70 91 L 58 91 Z" fill="#3a1505"/>
+  <path d="M 59 90 L 61 91 M 65 90 L 67 91" stroke="#fff5d0" stroke-width="1"/>
+
+  <!-- Massive bushy beard -->
+  <path d="M 38 88 Q 38 102 46 110 Q 56 116 64 116 Q 72 116 82 110 Q 90 102 90 88 Q 80 96 64 96 Q 48 96 38 88 Z" fill="#0a0502"/>
+  <path d="M 44 100 Q 54 110 64 112 Q 74 110 84 100 L 82 108 Q 64 116 46 108 Z" fill="#000"/>
+  <!-- Beard tendrils -->
+  <path d="M 50 110 L 48 122 M 64 116 L 64 126 M 78 110 L 80 122" stroke="#0a0502" stroke-width="2" stroke-linecap="round"/>
+</svg>

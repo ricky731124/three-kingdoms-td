@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <radialGradient id="bgFm" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#b0b0b8"/>
+      <stop offset="100%" stop-color="#4a4a52"/>
+    </radialGradient>
+  </defs>
+  <!-- BG circle -->
+  <circle cx="48" cy="48" r="46" fill="url(#bgFm)" stroke="#1a1a20" stroke-width="2"/>
+  <!-- Spear behind -->
+  <line x1="20" y1="14" x2="78" y2="84" stroke="#5a3424" stroke-width="3"/>
+  <path d="M 14 8 L 24 12 L 22 18 L 16 16 Z" fill="#c8c8d0" stroke="#1a1a20" stroke-width="0.8"/>
+  <!-- Head + helmet -->
+  <ellipse cx="48" cy="44" rx="18" ry="20" fill="#d8b88a"/>
+  <path d="M 30 38 Q 36 22 48 20 Q 60 22 66 38 L 64 42 Q 48 32 32 42 Z" fill="#5a5a64" stroke="#1a1a20" stroke-width="1.2"/>
+  <rect x="44" y="14" width="8" height="6" fill="#4a4a52"/>
+  <!-- Face -->
+  <path d="M 38 48 L 44 50 L 42 52 L 38 51 Z M 58 48 L 52 50 L 54 52 L 58 51 Z" fill="#1a1a20"/>
+  <path d="M 42 56 L 54 56" stroke="#1a1a20" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Body / chest armor -->
+  <path d="M 28 70 Q 32 60 48 58 Q 64 60 68 70 L 70 90 L 26 90 Z" fill="#3a3a44" stroke="#1a1a20" stroke-width="1"/>
+  <path d="M 38 66 L 38 88 M 48 66 L 48 88 M 58 66 L 58 88" stroke="#6a6a72" stroke-width="0.6"/>
+</svg>

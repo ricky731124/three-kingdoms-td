@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <radialGradient id="bgHv" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#8fa4c4"/>
+      <stop offset="60%" stop-color="#4a5a78"/>
+      <stop offset="100%" stop-color="#222c40"/>
+    </radialGradient>
+    <linearGradient id="steelHv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f6fa"/>
+      <stop offset="45%" stop-color="#c2cad8"/>
+      <stop offset="100%" stop-color="#7a8498"/>
+    </linearGradient>
+    <linearGradient id="steelDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cdd5e2"/>
+      <stop offset="100%" stop-color="#5e6878"/>
+    </linearGradient>
+    <linearGradient id="capeHv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a6fd0"/>
+      <stop offset="100%" stop-color="#143a78"/>
+    </linearGradient>
+  </defs>
+  <circle cx="48" cy="48" r="46" fill="url(#bgHv)" stroke="#10182a" stroke-width="2.5"/>
+
+  <!-- Blue cape behind (contrast color) -->
+  <path d="M 20 40 Q 10 64 16 92 L 30 88 Q 26 64 32 46 Z" fill="url(#capeHv)" stroke="#0c1f44" stroke-width="1.2"/>
+  <path d="M 76 40 Q 86 64 80 92 L 66 88 Q 70 64 64 46 Z" fill="url(#capeHv)" stroke="#0c1f44" stroke-width="1.2"/>
+
+  <!-- Big silver tower shield behind -->
+  <path d="M 22 26 L 22 54 Q 22 70 48 82 Q 74 70 74 54 L 74 26 Z" fill="url(#steelDark)" stroke="#10182a" stroke-width="1.8"/>
+  <path d="M 48 26 L 48 78 M 26 50 L 70 50" stroke="#4a5468" stroke-width="1.5"/>
+  <!-- Gold boss stud center -->
+  <circle cx="48" cy="50" r="5" fill="#ffcc44" stroke="#7a5510" stroke-width="1"/>
+  <circle cx="48" cy="50" r="2" fill="#fff0b0"/>
+  <g fill="#e8eef6"><circle cx="48" cy="32" r="1.6"/><circle cx="48" cy="68" r="1.6"/><circle cx="30" cy="50" r="1.6"/><circle cx="66" cy="50" r="1.6"/></g>
+
+  <!-- Silver plate body -->
+  <path d="M 16 70 Q 24 60 48 58 Q 72 60 80 70 L 82 96 L 14 96 Z" fill="url(#steelHv)" stroke="#10182a" stroke-width="1.8"/>
+  <!-- Plate bands with bright highlights -->
+  <path d="M 16 76 Q 48 80 80 76" fill="none" stroke="#10182a" stroke-width="1.2"/>
+  <path d="M 16 76 Q 48 79 80 76" fill="none" stroke="#ffffff" stroke-width="0.6" opacity="0.7"/>
+  <path d="M 16 86 Q 48 90 80 86" fill="none" stroke="#10182a" stroke-width="1.2"/>
+  <!-- Rivets -->
+  <g fill="#fbfdff" stroke="#5e6878" stroke-width="0.4">
+    <circle cx="28" cy="74" r="1.5"/><circle cx="42" cy="74" r="1.5"/><circle cx="54" cy="74" r="1.5"/><circle cx="68" cy="74" r="1.5"/>
+  </g>
+  <!-- Gold chest emblem (diamond) -->
+  <path d="M 42 82 L 48 74 L 54 82 L 48 90 Z" fill="#ffcc44" stroke="#7a5510" stroke-width="1"/>
+  <path d="M 48 74 L 48 90" stroke="#b88820" stroke-width="0.5"/>
+
+  <!-- Big silver helmet -->
+  <path d="M 26 36 Q 30 14 48 10 Q 66 14 70 36 L 68 46 Q 48 32 28 46 Z" fill="url(#steelHv)" stroke="#10182a" stroke-width="1.8"/>
+  <!-- Helmet highlight -->
+  <path d="M 34 18 Q 44 14 52 16" stroke="#ffffff" stroke-width="1.5" opacity="0.8" fill="none" stroke-linecap="round"/>
+  <!-- Curved horns (steel) -->
+  <path d="M 24 24 Q 10 12 6 26 Q 16 18 26 30 Z" fill="url(#steelDark)" stroke="#10182a" stroke-width="1.2"/>
+  <path d="M 72 24 Q 86 12 90 26 Q 80 18 70 30 Z" fill="url(#steelDark)" stroke="#10182a" stroke-width="1.2"/>
+  <!-- Gold crown spike -->
+  <path d="M 48 10 L 44 1 L 52 1 Z" fill="#ffcc44" stroke="#7a5510" stroke-width="0.8"/>
+  <!-- Helmet center ridge -->
+  <path d="M 46 14 L 44 40 L 52 40 L 50 14 Z" fill="url(#steelDark)" stroke="#10182a" stroke-width="0.6"/>
+
+  <!-- Cyan glowing visor (differentiate from red, reads clearly) -->
+  <rect x="32" y="40" width="32" height="7" rx="2" fill="#0a1020" stroke="#10182a" stroke-width="0.6"/>
+  <rect x="36" y="42" width="9" height="3" rx="1.5" fill="#4fd6ff"/>
+  <rect x="51" y="42" width="9" height="3" rx="1.5" fill="#4fd6ff"/>
+  <circle cx="40" cy="43.5" r="4" fill="#4fd6ff" opacity="0.35"/>
+  <circle cx="55" cy="43.5" r="4" fill="#4fd6ff" opacity="0.35"/>
+
+  <!-- Mouth grill -->
+  <path d="M 38 54 L 58 54 L 55 62 L 41 62 Z" fill="url(#steelDark)" stroke="#10182a" stroke-width="0.8"/>
+  <path d="M 43 54 L 43 62 M 48 54 L 48 62 M 53 54 L 53 62" stroke="#10182a" stroke-width="0.6"/>
+
+  <!-- Spiked silver pauldrons -->
+  <path d="M 8 68 Q 14 58 24 62 L 28 74 Q 16 82 8 68 Z" fill="url(#steelHv)" stroke="#10182a" stroke-width="1.2"/>
+  <path d="M 14 62 L 12 55 L 18 59 Z" fill="url(#steelDark)" stroke="#10182a" stroke-width="0.5"/>
+  <path d="M 88 68 Q 82 58 72 62 L 68 74 Q 80 82 88 68 Z" fill="url(#steelHv)" stroke="#10182a" stroke-width="1.2"/>
+  <path d="M 82 62 L 84 55 L 78 59 Z" fill="url(#steelDark)" stroke="#10182a" stroke-width="0.5"/>
+</svg>

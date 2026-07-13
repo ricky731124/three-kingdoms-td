@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <radialGradient id="bgCv" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#ff9a4d"/>
+      <stop offset="100%" stop-color="#7a3408"/>
+    </radialGradient>
+  </defs>
+  <circle cx="48" cy="48" r="46" fill="url(#bgCv)" stroke="#1a0a05" stroke-width="2"/>
+  <!-- Speed lines (motion) -->
+  <line x1="6" y1="40" x2="18" y2="42" stroke="#fff" stroke-width="1.5" opacity="0.4"/>
+  <line x1="4" y1="50" x2="18" y2="50" stroke="#fff" stroke-width="1.2" opacity="0.35"/>
+  <line x1="6" y1="60" x2="18" y2="58" stroke="#fff" stroke-width="1.0" opacity="0.3"/>
+  <!-- Horse body silhouette below -->
+  <ellipse cx="48" cy="72" rx="28" ry="10" fill="#3a2010" stroke="#1a0a05" stroke-width="1"/>
+  <path d="M 24 72 L 22 86 L 28 86 L 30 74 Z M 66 72 L 68 86 L 74 86 L 72 74 Z" fill="#3a2010"/>
+  <path d="M 36 70 L 30 72 L 34 76 Z" fill="#3a2010"/>
+  <!-- Sword raised behind -->
+  <line x1="64" y1="14" x2="82" y2="36" stroke="#dadcef" stroke-width="2.5"/>
+  <rect x="60" y="12" width="6" height="4" fill="#d4a017" stroke="#1a0a05" stroke-width="0.6"/>
+  <!-- Head + helmet -->
+  <ellipse cx="48" cy="40" rx="16" ry="18" fill="#e8b88a"/>
+  <path d="M 32 36 Q 36 18 48 16 Q 60 18 64 36 L 62 40 Q 48 28 34 40 Z" fill="#8b3308" stroke="#1a0a05" stroke-width="1"/>
+  <!-- Helmet plume (orange) -->
+  <path d="M 44 14 Q 48 4 52 14" fill="#ff5522" stroke="#1a0a05" stroke-width="0.5"/>
+  <!-- Sharp eyes -->
+  <path d="M 38 44 L 44 46 L 42 48 Z M 58 44 L 52 46 L 54 48 Z" fill="#1a0a05"/>
+  <circle cx="42" cy="46" r="1" fill="#ff8855"/>
+  <circle cx="54" cy="46" r="1" fill="#ff8855"/>
+  <!-- Snarl mouth -->
+  <path d="M 42 52 Q 48 54 54 52" stroke="#1a0a05" stroke-width="1.2" fill="none"/>
+  <!-- Chest armor -->
+  <path d="M 32 70 Q 38 60 48 58 Q 58 60 64 70" fill="#5a3010" stroke="#1a0a05" stroke-width="1"/>
+</svg>

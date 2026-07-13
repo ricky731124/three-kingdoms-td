@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <radialGradient id="bgHl" cx="50%" cy="40%" r="68%">
+      <stop offset="0%" stop-color="#a8eebd"/>
+      <stop offset="55%" stop-color="#2a7848"/>
+      <stop offset="100%" stop-color="#0a2a18"/>
+    </radialGradient>
+    <linearGradient id="robeHl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffaf0"/>
+      <stop offset="100%" stop-color="#c8c0a0"/>
+    </linearGradient>
+  </defs>
+  <!-- BG -->
+  <circle cx="48" cy="48" r="46" fill="url(#bgHl)" stroke="#0a2a14" stroke-width="2"/>
+  <!-- Halo behind head -->
+  <circle cx="48" cy="34" r="20" fill="none" stroke="#a8eebd" stroke-width="2.5" opacity="0.85"/>
+  <circle cx="48" cy="34" r="22" fill="none" stroke="#5dde7a" stroke-width="0.8" opacity="0.6"/>
+  <!-- Healing herbs left and right (松枝) -->
+  <path d="M 12 70 L 6 60 M 12 70 L 4 66 M 12 70 L 8 76 M 12 70 L 18 64 M 12 70 L 16 78" stroke="#27ae60" stroke-width="1.5" stroke-linecap="round"/>
+  <ellipse cx="6" cy="60" rx="3" ry="1.5" fill="#27ae60"/>
+  <ellipse cx="18" cy="64" rx="3" ry="1.5" fill="#27ae60"/>
+  <path d="M 84 70 L 90 60 M 84 70 L 92 66 M 84 70 L 88 76 M 84 70 L 78 64 M 84 70 L 80 78" stroke="#27ae60" stroke-width="1.5" stroke-linecap="round"/>
+  <ellipse cx="90" cy="60" rx="3" ry="1.5" fill="#27ae60"/>
+  <ellipse cx="78" cy="64" rx="3" ry="1.5" fill="#27ae60"/>
+
+  <!-- Long flowing robe -->
+  <path d="M 22 64 Q 28 56 48 54 Q 68 56 74 64 L 80 94 L 16 94 Z" fill="url(#robeHl)" stroke="#1a3010" stroke-width="1.2"/>
+  <!-- Robe shadow folds -->
+  <path d="M 36 64 L 32 94 M 48 64 L 48 94 M 60 64 L 64 94" stroke="#c8b890" stroke-width="0.6"/>
+  <!-- Green stole (披帶) -->
+  <path d="M 26 64 Q 48 72 70 64 L 68 72 Q 48 80 28 72 Z" fill="#27ae60" stroke="#0a2a14" stroke-width="0.8"/>
+  <!-- Gold trim on stole -->
+  <path d="M 28 72 Q 48 80 68 72" fill="none" stroke="#d4a017" stroke-width="1"/>
+
+  <!-- Pulled-back hooded head -->
+  <ellipse cx="48" cy="40" rx="14" ry="17" fill="#f0c8a0"/>
+  <!-- White monastic cap/cowl -->
+  <path d="M 32 38 Q 34 22 48 20 Q 62 22 64 38 L 62 44 Q 48 36 34 44 Z" fill="#fffaf0" stroke="#1a3010" stroke-width="1"/>
+  <!-- Cap green band -->
+  <path d="M 32 38 Q 48 42 64 38" fill="none" stroke="#27ae60" stroke-width="1.5"/>
+  <!-- Tiny third-eye healing jade on forehead -->
+  <ellipse cx="48" cy="36" rx="2.5" ry="2" fill="#5dde7a" stroke="#1a3010" stroke-width="0.4"/>
+  <ellipse cx="48" cy="35.5" rx="0.8" ry="0.6" fill="#fff"/>
+
+  <!-- Calm closed eyes -->
+  <path d="M 38 44 Q 42 42 46 44" stroke="#1a3010" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <path d="M 50 44 Q 54 42 58 44" stroke="#1a3010" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <!-- Eyelashes hint -->
+  <path d="M 40 46 L 41 47 M 44 46 L 43 47 M 52 46 L 53 47 M 56 46 L 55 47" stroke="#1a3010" stroke-width="0.5"/>
+
+  <!-- Gentle benevolent smile -->
+  <path d="M 42 52 Q 48 56 54 52" stroke="#1a3010" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+
+  <!-- Hands in prayer mudra at chest -->
+  <path d="M 42 68 Q 48 62 54 68 L 54 78 Q 48 82 42 78 Z" fill="#f0c8a0" stroke="#1a3010" stroke-width="0.8"/>
+  <path d="M 48 64 L 48 80" stroke="#1a3010" stroke-width="0.5"/>
+
+  <!-- Floating healing motes around -->
+  <circle cx="14" cy="44" r="2" fill="#5dde7a" opacity="0.8"/>
+  <circle cx="82" cy="44" r="2" fill="#5dde7a" opacity="0.8"/>
+  <circle cx="20" cy="30" r="1.5" fill="#a8eebd" opacity="0.7"/>
+  <circle cx="76" cy="30" r="1.5" fill="#a8eebd" opacity="0.7"/>
+  <circle cx="30" cy="18" r="1.2" fill="#5dde7a" opacity="0.6"/>
+  <circle cx="66" cy="18" r="1.2" fill="#5dde7a" opacity="0.6"/>
+</svg>
